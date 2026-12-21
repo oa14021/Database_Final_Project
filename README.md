@@ -1,4 +1,4 @@
-# Movie Ticket Booking System (Cinemax)
+# Movie Ticket Booking System
 
 ## Final Database Project
 
