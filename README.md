@@ -60,7 +60,7 @@ Relationships:
 - One-to-many: a cinema has many halls, a hall has many seats, a showtime has many tickets, a booking has many tickets and payments.
 - Many-to-many: movies and genres (movie_genres), showtimes and seats (tickets), movies and customers (reviews).
 
-![Entity Relationship Diagram](docs/er_diagram.png)
+<img width="907" height="796" alt="er_diagram" src="https://github.com/user-attachments/assets/3757d7cc-4fbf-491c-b1e9-2395f7d81f04" />
 
 Design decisions:
 
