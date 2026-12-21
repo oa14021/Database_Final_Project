@@ -2,11 +2,12 @@
 
 ## Final Database Project
 
-**Author:** Adinai Osmonova
-**University:** American University of Central Asia
-**Major:** Software Engineering
-**Course:** Databases
+**Author:** Adinai Osmonova  
+**University:** American University of Central Asia  
+**Major:** Software Engineering  
+**Course:** Databases  
 **DBMS:** PostgreSQL 18
+
 
 ## 1. Project Description
 
